@@ -29,7 +29,7 @@ learned everything I know today about databases.
 
 - **Text editor**: I use [helix](https://helix-editor.com/)
 - **VCS**: I use [jj](https://jj-vcs.github.io/jj/latest/)
-- **OS**: I have a linux desktop with [arch](https://archlinux.org/) and
+- **OS**: I have a linux desktop with [aerynOS](https://github.com/aerynOS/) and
   [niri](https://github.com/YaLTeR/niri) as well as a mac
 - **Keyboards**: I own a cool Kyria and Elora from
   [splitkb](https://splitkb.com/). I write with [ergo-l](https://ergol.org/)
